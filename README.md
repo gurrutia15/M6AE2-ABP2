@@ -1,4 +1,4 @@
-# m6ae1-abp1 - Tabla de Usuarios con Vue.js y Bootstrap
+# m6ae2-abp2 - Tabla de Usuarios con Vue.js y Bootstrap
 
 Este proyecto es una tabla de personajes ficticios desarrollada con **Vue.js 3** y **Bootstrap 5**, que muestra datos de cinco personajes de forma reactiva. Cumple con los requerimientos de estilo, estructura y buenas prácticas de desarrollo frontend.
 
