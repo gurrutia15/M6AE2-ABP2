@@ -1,14 +1,12 @@
 # m6ae1-abp1 - Tabla de Usuarios con Vue.js y Bootstrap
 
-Este proyecto es una tabla de usuarios desarrollada con **Vue.js 3** y **Bootstrap 5**, que muestra datos de tres personas de forma reactiva. Cumple con los requerimientos de estilo, estructura y buenas prácticas de desarrollo frontend.
+Este proyecto es una tabla de personajes ficticios desarrollada con **Vue.js 3** y **Bootstrap 5**, que muestra datos de cinco personajes de forma reactiva. Cumple con los requerimientos de estilo, estructura y buenas prácticas de desarrollo frontend.
 
 ## 📋 Descripción
 
-Se muestra una tabla con los siguientes datos de tres personas:
+Se muestra una tabla con los siguientes datos de cinco personajes:
 - Nombre
-- Apellido
-- Fecha de nacimiento
-- Edad
+- Descripción
 
 Los datos están almacenados en la propiedad `data` de la instancia de Vue y se renderizan dinámicamente usando `v-for`.
 
@@ -41,13 +39,13 @@ Ejecutamos el servidor de desarrollo
 ```
 npm run dev
 ```
-6. Abre tu navegador en http://localhost:5173 (o el puerto que indique CLI).
+6. Abre tu navegador en http://localhost:5173 (o el puerto que indique Vite).
 
 ## 🧩 Estructura del componente
 
 El componente PersonajesFicticiosComponent.vue incluye:
 
-- Template: Tabla con clases de Bootstrap (table, table-responsive, w-50, etc.).
+- Template: Tabla con clases de Bootstrap (table, table-responsive, w-100, etc.).
 - Script: Datos definidos en data() como un array de objetos.
 - Style: Estilos con scoped y :deep() para afectar elementos internos de Bootstrap.
 
